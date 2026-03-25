@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>theme-scheduler</AssemblyName>
+    <Product>Theme Scheduler</Product>
+    <Version>1.0.0</Version>
+    <Description>Auto dark/light mode based on sunset</Description>
+    <Company>Double232 Studios</Company>
+    <Authors>Double232 Studios</Authors>
+    <Copyright>Copyright (c) 2026 Double232 Studios. All rights reserved.</Copyright>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+</Project>
