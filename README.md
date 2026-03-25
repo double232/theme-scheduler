@@ -84,4 +84,4 @@ Output: `bin/Release/net10.0-windows/win-x64/publish/theme-scheduler.exe`
 
 ## License
 
-MIT
+MIT Non-Commercial -- free to use, modify, and share, but not for commercial distribution. See [LICENSE](LICENSE).
